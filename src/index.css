@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 50 100% 91%;  /* #FFF8D4 - cream background */
+    --foreground: 225 19% 24%;  /* #313647 - dark blue-gray text */
+
+    --muted: 203 19% 33%;  /* #435663 - medium blue-gray */
+    --muted-foreground: 50 100% 91%;
+
+    --popover: 50 100% 91%;  /* #FFF8D4 */
+    --popover-foreground: 225 19% 24%;  /* #313647 */
+
+    --border: 203 19% 33%;  /* #435663 */
+    --input: 203 19% 33%;
+
+    --card: 50 100% 91%;  /* #FFF8D4 - cream cards */
+    --card-foreground: 225 19% 24%;  /* #313647 */
+
+    --primary: 81 23% 62%;  /* #A3B087 - sage green */
+    --primary-foreground: 225 19% 24%;  /* #313647 */
+
+    --secondary: 203 19% 33%;  /* #435663 - medium blue-gray */
+    --secondary-foreground: 50 100% 91%;  /* #FFF8D4 */
+
+    --accent: 81 23% 62%;  /* #A3B087 - sage green */
+    --accent-foreground: 225 19% 24%;  /* #313647 */
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 50 100% 91%;
+
+    --ring: 81 23% 62%;  /* #A3B087 */
+
+    --radius: 0.5rem;
+  }
+
+  :root[class~="dark"] {
+    --background: 225 19% 24%;  /* #313647 */
+    --foreground: 50 100% 91%;  /* #FFF8D4 */
+
+    --muted: 203 19% 33%;  /* #435663 */
+    --muted-foreground: 50 100% 91%;
+
+    --accent: 81 23% 62%;  /* #A3B087 */
+    --accent-foreground: 225 19% 24%;
+
+    --popover: 225 19% 24%;
+    --popover-foreground: 50 100% 91%;
+
+    --border: 203 19% 33%;
+    --input: 203 19% 33%;
+
+    --card: 225 19% 24%;
+    --card-foreground: 50 100% 91%;
+
+    --primary: 81 23% 62%;  /* #A3B087 */
+    --primary-foreground: 225 19% 24%;
+
+    --secondary: 203 19% 33%;  /* #435663 */
+    --secondary-foreground: 50 100% 91%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 50 100% 91%;
+
+    --ring: 81 23% 62%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
